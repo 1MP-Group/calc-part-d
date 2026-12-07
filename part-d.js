@@ -1,5 +1,5 @@
 function calculatePartD() {
-    const basePremium = 38.99; // 2026 value
+    const basePremium = 41.33; // 2027 value for part D
     const uncoveredMonths = parseInt(document.getElementById('partD-months').value);
 
     if (isNaN(uncoveredMonths)) {
